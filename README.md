@@ -4,13 +4,17 @@ A small Python script that reads a log file, counts failed logins per IP address
 
 ## How to run
 
+```
 python3 detector.py
+```
 
 ## Example output
 
+```
 Failed login report
 ALERT: 192.168.1.20 had 5 failed logins (possible brute force)
 10.0.0.8: 1 failed login(s)
+```
 
 ## Notes
 
